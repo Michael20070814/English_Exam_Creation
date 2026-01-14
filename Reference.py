@@ -8,7 +8,7 @@ from PySide6.QtWidgets import (QApplication, QMainWindow, QWidget, QPushButton, 
 from google import genai
 from google.genai import types
 
-GOOGLE_API_KEY = "AIzaSyA1JMTzY37on1jvACjbu9_reZopD5nImZA" # User to fill this in for Google AI Studio
+GOOGLE_API_KEY = "" # User to fill this in for Google AI Studio
 
 import docx
 import datetime

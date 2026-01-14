@@ -17,7 +17,7 @@ import requests
 import json
 
 # LingYa AI API 配置 - 请填入你的 API Key
-LINGYA_API_KEY = "sk-Cg2qsSpHKhVL6A4mfe2bCvgYxDOrNlZg7laxEGYsd7cf0Bo1"  # 在这里填入你的 LingYa API Key
+LINGYA_API_KEY = ""  # 在这里填入你的 LingYa API Key
 LINGYA_API_URL = "https://api.lingyaai.cn/v1/chat/completions"
 
 # ===================== 图标设置 =====================
